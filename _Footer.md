@@ -1,1 +1,1 @@
-Forex Trader Pro 
+Forex Trader Pro [Wisefx.ID](https://Wisefx.ID)
