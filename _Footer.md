@@ -1,1 +1,1 @@
-Forex Trader Pro WisefxID
+Forex Trader Pro 
